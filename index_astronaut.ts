@@ -42,4 +42,15 @@ const astronaut3: Astronaut = {
   experienceYears: 21,
   assistantRobot: robot1,
   missions: ["ISS Maintenance", "Gemini program", "International Space Station"	]
+
 }
+
+type SpaceUnit = Astronaut | Robot;
+
+let unit: SpaceUnit;
+
+unit = robot2;
+console.log("Unit as a Robot", unit.model);
+
+unit = astronaut2;
+console.log("Unit as an Astronaut", unit.missions);
